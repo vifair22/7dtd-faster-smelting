@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="utf-8"?>
+<configs>
+
+	<!-- Base Scrap Resources -->
+	
+<append xpath="/items/item[@name='resourceScrapIron']" >
+	<property name="MeltTimePerUnit" value="0.0005"/>
+</append>
+
+<append xpath="/items/item[@name='resourceCrushedSand']" >
+	<property name="MeltTimePerUnit" value="0.0005"/>
+</append>
+
+<append xpath="/items/item[@name='resourceScrapBrass']" >
+	<property name="MeltTimePerUnit" value="0.0005"/>
+</append>
+
+<append xpath="/items/item[@name='resourceScrapLead']" >
+	<property name="MeltTimePerUnit" value="0.0005"/>
+</append>
+
+<append xpath="/items/item[@name='resourceClayLump']" >
+	<property name="MeltTimePerUnit" value="0.0005"/>
+</append>
+
+<append xpath="/items/item[@name='resourceBrokenGlass']" >
+	<property name="MeltTimePerUnit" value="0.0005"/>
+</append>
+
+<set xpath="/items/item[@name='unit_iron']/property[@name='MeltTimePerUnit']/@value">0.0005</set>
+<set xpath="/items/item[@name='resourceRockSmall']/property[@name='MeltTimePerUnit']/@value">0.0005</set>
+
+	<!-- Lootable Scrap Items -->
+
+<append xpath="/items/item[contains (@name, 'Trophy')]" >
+	<property name="MeltTimePerUnit" value="0.0005"/>
+</append>
+
+<append xpath="/items/item[contains (@name, 'Knob')]" >
+	<property name="MeltTimePerUnit" value="0.0005"/>
+</append>
+
+<append xpath="/items/item[contains (@name, 'Radiator')]" >
+	<property name="MeltTimePerUnit" value="0.0005"/>
+</append>
+
+<append xpath="/items/item[contains (@name, 'FishingWeight')]" >
+	<property name="MeltTimePerUnit" value="0.0005"/>
+</append>
+
+<append xpath="/items/item[contains (@name, 'CandleStick')]" >
+	<property name="MeltTimePerUnit" value="0.0005"/>
+</append>
+
+<append xpath="/items/item[contains (@name, 'casinoCoin')]" >
+	<property name="MeltTimePerUnit" value="0.0005"/>
+</append>	
+
+	<!--Additional Resources and Tools-->
+
+ 
+<append xpath="/items/item[@name='resourceForgedIron']" >
+	<property name="MeltTimePerUnit" value="0.0005"/>
+</append>
+<append xpath="/items/item[@name='resourceMetalPipe']" >
+	<property name="MeltTimePerUnit" value="0.0005"/>
+</append>
+<append xpath="/items/item[@name='resourceForgedSteel']" >
+	<property name="MeltTimePerUnit" value="0.0005"/>
+</append>
+<append xpath="/items/item[@name='resourceBuckshot']" >
+	<property name="MeltTimePerUnit" value="0.0005"/>
+</append>
+<append xpath="/items/item[@name='resourceMechanicalParts']" >
+	<property name="MeltTimePerUnit" value="0.0005"/>
+</append>
+<append xpath="/items/item[@name='resourceSpring']" >
+	<property name="MeltTimePerUnit" value="0.0005"/>
+</append>
+<append xpath="/items/item[@name='resourceNail']" >
+	<property name="MeltTimePerUnit" value="0.0005"/>
+</append>
+<!-- These items are no longer in the game in A21.
+<append xpath="/items/item[@name='resourceHubcap']" >
+	<property name="MeltTimePerUnit" value="0.0005"/>
+</append>
+<append xpath="/items/item[@name='resourceAirFilter']" >
+	<property name="MeltTimePerUnit" value="0.0005"/>
+</append>
+<append xpath="/items/item[@name='resourceCandyTin']" >
+	<property name="MeltTimePerUnit" value="0.0005"/>
+</append>-->
+<append xpath="/items/item[@name='carBattery']" >
+	<property name="MeltTimePerUnit" value="0.0005"/>
+</append>
+<append xpath="/items/item[@name='resourceHeadlight']" >
+	<property name="MeltTimePerUnit" value="0.0005"/>
+</append>
+
+<append xpath="/items/item[contains(@name, 'meleeTool')]" >
+	<property name="MeltTimePerUnit" value="0.0005"/>
+</append>
+
+</configs>
